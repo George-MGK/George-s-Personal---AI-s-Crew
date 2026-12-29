@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI’s Crew (For SBC’s) — Version 01</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/glass.css" />
+  </head>
+  <body>
+    <!-- 3D Moving Wallpaper Layers -->
+    <div class="bg3d-stage" aria-hidden="true">
+      <div class="bg3d-wallpaper" id="bg3dWallpaper"></div>
+      <div class="bg3d-mist bg3d-mist-1"></div>
+      <div class="bg3d-mist bg3d-mist-2"></div>
+      <div class="bg3d-vignette"></div>
+      <canvas id="bg3dCanvas" class="bg3d-canvas"></canvas>
+    </div>
+
+    <!-- App Mount -->
+    <div id="app" class="app-shell"></div>
+
+    <!-- Global Floating Controls (Settings & Walter AI) -->
+    <div id="globalOverlays"></div>
+
+    <!-- Modal / Drawer Root -->
+    <div id="modalRoot"></div>
+
+    <!-- Toast Container -->
+    <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+
+    <!-- Ordered Classic Scripts (100% file:// and HTTP compatible) -->
+    <script src="./js/icons.js"></script>
+    <script src="./js/i18n.js"></script>
+    <script src="./js/syllabusData.js"></script>
+    <script src="./js/aiContentEngine.js"></script>
+    <script src="./js/state.js"></script>
+    <script src="./js/bg3d.js"></script>
+    <script src="./js/walter.js"></script>
+    <script src="./js/components/home.js"></script>
+    <script src="./js/components/student.js"></script>
+    <script src="./js/components/admin.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
